@@ -1,6 +1,5 @@
 //
 //  ShakeEffect.swift
-//  Continue
 //
 
 import SwiftUI

@@ -1,6 +1,5 @@
 //
 //  ViewExtension.swift
-//  GeometryEffects
 //
 
 import Foundation

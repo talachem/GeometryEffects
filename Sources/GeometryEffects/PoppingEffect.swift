@@ -1,6 +1,5 @@
 //
 //  PoppingEffect.swift
-//  Continue
 //
 
 import SwiftUI

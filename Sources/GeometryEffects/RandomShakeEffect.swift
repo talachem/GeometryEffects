@@ -1,6 +1,5 @@
 //
 //  RandomShakeEffect.swift
-//  Continue
 //
 
 import SwiftUI

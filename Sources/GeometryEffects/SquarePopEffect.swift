@@ -1,6 +1,5 @@
 //
 //  SquarePopEffect.swift
-//  Tandem
 //
 
 import SwiftUI
